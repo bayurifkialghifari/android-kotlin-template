@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal geometric template mark (replace with your project's brand mark) -->
+    <path
+        android:fillColor="#C8F135"
+        android:pathData="M34,34 L74,34 Q82,34 82,42 L82,66 Q82,74 74,74 L34,74 Q26,74 26,66 L26,42 Q26,34 34,34 Z" />
+    <path
+        android:fillColor="#101114"
+        android:pathData="M43,45 L65,45 Q68,45 68,48 L68,60 Q68,63 65,63 L43,63 Q40,63 40,60 L40,48 Q40,45 43,45 Z" />
+    <path
+        android:fillColor="#FAFAF8"
+        android:pathData="M54,54 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

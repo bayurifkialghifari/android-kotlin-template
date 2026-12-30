@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TODO(template): Perbarui app_name, teks brand, dan github_url untuk proyek Anda. -->
+    <string name="app_name">AppTemplate</string>
+    <string name="brand_tagline">STARTER KOTLIN + COMPOSE</string>
+    <string name="brand_subtitle">Template Android local-first berdasarkan konvensi CameraTranslate &amp; TeddyGuard.</string>
+    <string name="github_url">https://github.com/bayurifkialghifari/android-kotlin-template</string>
+
+    <string name="github">GitHub</string>
+    <string name="help">Cara kerja</string>
+    <string name="menu">Menu</string>
+    <string name="back">Kembali</string>
+    <string name="close">Tutup</string>
+
+    <string name="action_primary">Aksi Utama</string>
+    <string name="action_primary_desc">Ganti dengan layar atau alur inti aplikasi.</string>
+    <string name="action_secondary">Aksi Sekunder</string>
+    <string name="action_secondary_desc">Aktifkan status atau buka alat pendukung.</string>
+    <string name="action_secondary_active">Aktif</string>
+    <string name="action_secondary_stop">Ketuk untuk matikan</string>
+
+    <string name="mode_one">Standar</string>
+    <string name="mode_two">Ringkas</string>
+    <string name="mode_three">Fokus</string>
+    <string name="mode_meta">Mode aktif: %1$s</string>
+
+    <string name="status_ready">Siap</string>
+    <string name="status_active">Aktif</string>
+    <string name="status_idle">Nonaktif</string>
+
+    <string name="card_log_title">Log Aktivitas</string>
+    <string name="card_log_subtitle">Event sesi di memori · %1$d tercatat</string>
+    <string name="card_log_empty">Belum ada event tercatat. Coba kontrol starter di atas.</string>
+    <string name="action_clear">Hapus</string>
+    <string name="view_log">Lihat log</string>
+
+    <string name="menu_title">Menu</string>
+    <string name="menu_log">Log aktivitas</string>
+    <string name="menu_log_desc">Lihat event sesi terbaru di memori</string>
+    <string name="menu_help">Tentang template ini</string>
+    <string name="menu_help_desc">Aturan arsitektur dan checklist kustomisasi</string>
+    <string name="menu_github">Kode sumber di GitHub</string>
+    <string name="menu_github_desc">Buka repositori di browser</string>
+
+    <string name="help_title">Proyek Template</string>
+    <string name="help_body_1">Repositori ini adalah template Android Kotlin + Jetpack Compose siap pakai yang dirangkum dari CameraTranslate dan TeddyGuard.</string>
+    <string name="help_body_2">Jaga logika murni di engine/ tanpa impor Android, tulis setiap string di values/ dan values-in/, serta simpan log sesi di memori saja.</string>
+    <string name="help_body_3">Sebelum merilis aplikasi nyata, ikuti checklist di AGENTS.md lalu perbarui PRD.md, DESIGN.md, CHANGELOG.md, dan README.md.</string>
+    <string name="help_version">Template v%1$s</string>
+
+    <string name="log_event_mode">Mode diganti ke %1$s</string>
+    <string name="log_event_primary">Aksi utama diketuk</string>
+    <string name="log_event_toggle_on">Status sekunder diaktifkan</string>
+    <string name="log_event_toggle_off">Status sekunder dimatikan</string>
+    <string name="log_event_cleared">Log aktivitas dibersihkan</string>
+</resources>

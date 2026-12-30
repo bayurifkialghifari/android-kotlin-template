@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TODO(template): Update app_name, brand strings, and github_url for your project. -->
+    <string name="app_name">AppTemplate</string>
+    <string name="brand_tagline">KOTLIN + COMPOSE STARTER</string>
+    <string name="brand_subtitle">Local-first Android starter built from CameraTranslate &amp; TeddyGuard conventions.</string>
+    <string name="github_url">https://github.com/bayurifkialghifari/android-kotlin-template</string>
+
+    <string name="github">GitHub</string>
+    <string name="help">How it works</string>
+    <string name="menu">Menu</string>
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+
+    <string name="action_primary">Primary Action</string>
+    <string name="action_primary_desc">Replace with your core screen or flow.</string>
+    <string name="action_secondary">Secondary Action</string>
+    <string name="action_secondary_desc">Toggle state or open a secondary tool.</string>
+    <string name="action_secondary_active">Active</string>
+    <string name="action_secondary_stop">Tap to stop</string>
+
+    <string name="mode_one">Standard</string>
+    <string name="mode_two">Compact</string>
+    <string name="mode_three">Focus</string>
+    <string name="mode_meta">Active mode: %1$s</string>
+
+    <string name="status_ready">Ready</string>
+    <string name="status_active">Active</string>
+    <string name="status_idle">Idle</string>
+
+    <string name="card_log_title">Activity Log</string>
+    <string name="card_log_subtitle">In-memory session events · %1$d recorded</string>
+    <string name="card_log_empty">No events recorded yet. Interact with the starter controls above.</string>
+    <string name="action_clear">Clear</string>
+    <string name="view_log">View log</string>
+
+    <string name="menu_title">Menu</string>
+    <string name="menu_log">Activity log</string>
+    <string name="menu_log_desc">Inspect recent in-memory session events</string>
+    <string name="menu_help">About this template</string>
+    <string name="menu_help_desc">Architecture rules and customization checklist</string>
+    <string name="menu_github">Source on GitHub</string>
+    <string name="menu_github_desc">Open the repository in browser</string>
+
+    <string name="help_title">Template Project</string>
+    <string name="help_body_1">This repository is a reusable Android Kotlin + Jetpack Compose template distilled from CameraTranslate and TeddyGuard.</string>
+    <string name="help_body_2">Keep pure logic under engine/ with zero Android imports, put every user-facing string in both values/ and values-in/, and keep session logs in memory only.</string>
+    <string name="help_body_3">Before shipping a real app, follow the checklist in AGENTS.md and rewrite PRD.md, DESIGN.md, CHANGELOG.md, and README.md.</string>
+    <string name="help_version">Template v%1$s</string>
+
+    <string name="log_event_mode">Mode switched to %1$s</string>
+    <string name="log_event_primary">Primary action tapped</string>
+    <string name="log_event_toggle_on">Secondary state enabled</string>
+    <string name="log_event_toggle_off">Secondary state disabled</string>
+    <string name="log_event_cleared">Activity log cleared</string>
+</resources>
